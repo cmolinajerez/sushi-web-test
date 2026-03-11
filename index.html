@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Restaurante japonés especializado en sushi, sashimi y platos calientes. Av. Providencia 2315, Santiago.">
+    <title>Sakura Sushi | Restaurante Japonés en Providencia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero" id="inicio">
+        <nav class="nav">
+            <a href="#inicio" class="nav-logo">Sakura Sushi</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#informacion">Información</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#promociones">Promociones</a></li>
+                <li><a href="#util">Información Útil</a></li>
+            </ul>
+        </nav>
+        <div class="hero-content">
+            <h1 class="hero-title">Sakura Sushi</h1>
+            <p class="hero-description">Restaurante japonés especializado en sushi, sashimi y platos calientes. Experiencia auténtica con los mejores ingredientes.</p>
+            <div class="hero-cta">
+                <a href="https://wa.me/56912345678?text=Hola,%20me%20gustaría%20hacer%20una%20reserva" class="btn btn-primary" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+                <a href="#menu" class="btn btn-secondary">Ver Menú</a>
+                <a href="#widget-container" class="btn btn-outline">Reservar por Chat</a>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </header>
+
+    <!-- Información del Restaurante -->
+    <section class="section section-info" id="informacion">
+        <div class="container">
+            <h2 class="section-title">Información del Restaurante</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Ubicación</h3>
+                    <p>Av. Providencia 2315, Local 12</p>
+                    <p class="info-sub">Providencia, Santiago</p>
+                </div>
+                <div class="info-card">
+                    <h3>Horarios de Atención</h3>
+                    <ul class="horarios">
+                        <li><strong>Lunes a Jueves:</strong> 12:00 - 15:00 / 19:00 - 23:00</li>
+                        <li><strong>Viernes y Sábado:</strong> 12:00 - 16:00 / 19:00 - 00:00</li>
+                        <li><strong>Domingo:</strong> 12:00 - 16:00</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>Contacto</h3>
+                    <ul class="contacto">
+                        <li><a href="tel:+56912345678">Teléfono: +56 9 1234 5678</a></li>
+                        <li><a href="https://wa.me/56912345678" target="_blank" rel="noopener">WhatsApp: +56 9 1234 5678</a></li>
+                        <li><a href="https://instagram.com/sakurasushi" target="_blank" rel="noopener">Instagram: @sakurasushi</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menú Destacado -->
+    <section class="section section-menu" id="menu">
+        <div class="container">
+            <h2 class="section-title">Menú Destacado</h2>
+            <div class="menu-featured">
+                <div class="menu-star">
+                    <span class="badge">Más pedido</span>
+                    <h3>Sakura Roll</h3>
+                    <p>Nuestro roll estrella con salmón fresco, palta y queso crema, coronado con salsa especial.</p>
+                </div>
+            </div>
+            <div class="menu-categories">
+                <h3>Categorías del Menú</h3>
+                <ul class="categories-list">
+                    <li><strong>Entradas:</strong> Edamame, Gyoza, Sopa Miso, Ensalada de algas</li>
+                    <li><strong>Sashimi:</strong> Salmón, Atún, Mixto, Pescado blanco</li>
+                    <li><strong>Rolls:</strong> California, Philadelphia, Tempura, Especiales de la casa</li>
+                    <li><strong>Platos Calientes:</strong> Ramen, Teriyaki, Tempura, Yakisoba</li>
+                    <li><strong>Postres:</strong> Mochi, Dorayaki, Té verde con helado</li>
+                </ul>
+            </div>
+            <div class="menu-notes">
+                <p>Contamos con opciones <strong>veganas</strong>, <strong>sin gluten</strong> y <strong>menú para niños</strong>. Consulta a nuestro personal.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promociones -->
+    <section class="section section-promo" id="promociones">
+        <div class="container">
+            <h2 class="section-title">Promociones Vigentes</h2>
+            <div class="promo-grid">
+                <div class="promo-card">
+                    <h3>Almuerzo Ejecutivo</h3>
+                    <p>Menú completo a precio especial de lunes a viernes.</p>
+                </div>
+                <div class="promo-card">
+                    <h3>Happy Hour</h3>
+                    <p>Descuentos en bebidas y entradas en horario vespertino.</p>
+                </div>
+                <div class="promo-card">
+                    <h3>Jueves de Ramen</h3>
+                    <p>Ramen especial cada jueves con precio promocional.</p>
+                </div>
+                <div class="promo-card">
+                    <h3>All You Can Eat</h3>
+                    <p>Viernes y sábado: todo lo que puedas comer de sushi y más.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Widget Container - Integración futura -->
+    <section class="section section-widget" id="widget-container">
+        <div class="container">
+            <h2 class="section-title">Reservar o Pedir</h2>
+            <div class="widget-placeholder">
+                <p>Widget de reservas y pedidos - Integración próxima</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Información Útil -->
+    <section class="section section-util" id="util">
+        <div class="container">
+            <h2 class="section-title">Información Útil</h2>
+            <div class="util-grid">
+                <div class="util-card">
+                    <h3>Estacionamiento</h3>
+                    <p>Estacionamiento disponible en el sector. Consulta con el personal por alternativas cercanas.</p>
+                </div>
+                <div class="util-card">
+                    <h3>Métodos de Pago</h3>
+                    <p>Efectivo, tarjetas de crédito y débito, transferencia bancaria.</p>
+                </div>
+                <div class="util-card">
+                    <h3>Accesibilidad</h3>
+                    <p>Local accesible para personas con movilidad reducida. Acceso por rampa.</p>
+                </div>
+                <div class="util-card">
+                    <h3>Política de Reservas</h3>
+                    <p>Reservas recomendadas para viernes y sábado. Reserva por WhatsApp o por el chat de la página web.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sakura Sushi. Av. Providencia 2315, Local 12.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
