@@ -408,9 +408,22 @@ body {
     box-shadow: 0 6px 24px rgba(37, 211, 102, 0.5);
 }
 
-/* Chat widget: asegurar posición y que no se superponga con WhatsApp en móvil */
+/* Chat widget: asegurar que los clics funcionen (evitar interferencia de estilos de la página) */
 #cardevchat-widget {
     z-index: 999999;
+}
+
+#cardevchat-widget button,
+#cardevchat-widget input {
+    pointer-events: auto !important;
+}
+
+#cardevchat-widget button {
+    cursor: pointer;
+}
+
+#cardevchat-widget input[type="text"] {
+    cursor: text;
 }
 
 @media (max-width: 480px) {

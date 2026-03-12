@@ -24,11 +24,13 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Cerrar menú al hacer clic fuera
+    // Cerrar menú al hacer clic fuera (excluir widget de chat)
     document.addEventListener('click', (e) => {
+        const target = e.target;
+        if (target?.closest?.('#cardevchat-widget')) return;
         if (navMenu?.classList.contains('active') &&
-            !navToggle?.contains(e.target) &&
-            !navMenu.contains(e.target)) {
+            !navToggle?.contains(target) &&
+            !navMenu.contains(target)) {
             navMenu.classList.remove('active');
         }
     });
