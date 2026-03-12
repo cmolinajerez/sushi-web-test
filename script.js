@@ -1,6 +1,6 @@
 /**
  * Sakura Sushi - Script principal
- * Menú móvil y scroll suave
+ * Menú móvil, scroll suave y apertura del widget de chat
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (navToggle && navMenu) {
         navToggle.addEventListener('click', () => {
             navMenu.classList.toggle('active');
-            navToggle.setAttribute('aria-label', 
+            navToggle.setAttribute('aria-label',
                 navMenu.classList.contains('active') ? 'Cerrar menú' : 'Abrir menú'
             );
         });
@@ -26,10 +26,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Cerrar menú al hacer clic fuera
     document.addEventListener('click', (e) => {
-        if (navMenu?.classList.contains('active') && 
-            !navToggle?.contains(e.target) && 
+        if (navMenu?.classList.contains('active') &&
+            !navToggle?.contains(e.target) &&
             !navMenu.contains(e.target)) {
             navMenu.classList.remove('active');
         }
     });
+
+    // Abrir widget de chat desde botones "Reservar por Chat" / "Abrir Chat"
+    function openChatWidget() {
+        window.dispatchEvent(new CustomEvent('cardevchat-open'));
+    }
+
+    document.getElementById('openChatBtn')?.addEventListener('click', openChatWidget);
+    document.getElementById('openChatBtnSection')?.addEventListener('click', openChatWidget);
 });
